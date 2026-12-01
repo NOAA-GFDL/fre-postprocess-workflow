@@ -34,7 +34,7 @@ env_setup () {
         conda remove fre-nctools 
     else
         # Conda envs automatically mapped to ~/.conda/envs/
-        conda create --prefix ${HOME}/.conda/envs/cylc-flow-tools-dev --clone /app/cylc-flow-tools/env --offline
+        conda create --prefix ${HOME}/.conda/envs/cylc-flow-tools-dev --clone /app/cylc-flow-tools/env #--offline
         source /app/miniforge/etc/profile.d/conda.sh
         conda deactivate
         conda activate cylc-flow-tools-dev
@@ -51,7 +51,8 @@ env_setup () {
 
 
     echo "VERSION CHECK:"
-    conda list | grep "fre-cli"
+    fre --version
+    #conda list | grep "fre-cli"
     conda list | grep "hsm"
     conda list | grep "fre-nctools"
 
