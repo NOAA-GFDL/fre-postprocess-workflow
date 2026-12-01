@@ -44,8 +44,8 @@ env_setup () {
     cd fre-cli
     echo "RE-INSTALL FRE-CLI"
     pip install .
-    echo "INSTALL FRE-NCTOOLS"
-    conda install -p ${HOME}/.conda/envs/cylc-flow-tools-dev noaa-gfdl::fre-nctools=2022.02.01
+#    echo "INSTALL FRE-NCTOOLS"
+#    conda install -p ${HOME}/.conda/envs/cylc-flow-tools-dev noaa-gfdl::fre-nctools=2022.02.01
     echo "INSTALL HSM"
     conda install -p ${HOME}/.conda/envs/cylc-flow-tools-dev noaa-gfdl::hsm=1.4.0
 
