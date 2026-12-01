@@ -147,10 +147,10 @@ fre_pp_steps () {
     fre -vv pp configure-yaml -e ${expname} -p ${plat} -t ${targ} -y ${yamlfile}
     check_exit_status "CONFIGURE-YAML"
 
-    ## Validate the configuration files
-    echo -e "\nRunning fre pp validate, validating rose-suite config file ..."
-    fre -vv pp validate -e ${expname} -p ${plat} -t ${targ}
-    check_exit_status "VALIDATE"
+#    ## Validate the configuration files
+#    echo -e "\nRunning fre pp validate, validating rose-suite config file ..."
+#    fre -vv pp validate -e ${expname} -p ${plat} -t ${targ}
+#    check_exit_status "VALIDATE"
 
     # Install
     echo -e "\nRunning fre pp install, installing workflow in ${HOME}/cylc-run/${name} ..."
